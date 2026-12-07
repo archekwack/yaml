@@ -8,7 +8,7 @@ if [[ -z "$PROJECT_PATH" ]]; then
 	exit 1
 fi
 
-if [[ ! -f "$PROJECT _PATH" ]]; then
+if [[ ! -f "$PROJECT_PATH" ]]; then
 	echo "ERROR: Project file not found: $PROJECT_PATH"
 	exit 1
 fi
