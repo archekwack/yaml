@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-PROJECT_PATH="$1:-";
+PROJECT_PATH="{$1:-}";
 
 if [[ -z "$PROJECT_PATH" ]]; then
 	echo "ERROR: Provide a project path as the first argument."
